@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - 'rules4*.ini'
+      - 'lists/**'
       - 'scripts/**'
       - '.github/workflows/rules-check.yml'
 permissions:
