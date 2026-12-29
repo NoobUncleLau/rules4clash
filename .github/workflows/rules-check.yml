@@ -6,7 +6,8 @@ on:
   push:
     branches: [main]
     paths:
-      - 'rules4*.ini'
+      - 'rules4clash.ini'
+      - 'QuantumultX.conf'
       - 'lists/**'
       - 'scripts/**'
       - '.github/workflows/rules-check.yml'
